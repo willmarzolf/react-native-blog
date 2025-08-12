@@ -1,0 +1,24 @@
+{
+  "blogposts": [
+    {
+      "id": "1",
+      "title": "API POST",
+      "content": "content for my post"
+    },
+    {
+      "id": "f24c",
+      "title": "New blog post",
+      "content": "New content"
+    },
+    {
+      "title": "Way better now",
+      "content": "Improved",
+      "id": "1a01"
+    },
+    {
+      "title": "R6 -edited",
+      "content": "New",
+      "id": "7ef1"
+    }
+  ]
+}
